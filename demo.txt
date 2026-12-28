@@ -1,1 +1,3 @@
 First gitHub repository for DevOps Laboratory
+Repository cloned to local machine and edited for further commits
+
